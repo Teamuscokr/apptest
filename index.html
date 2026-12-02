@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <title>작은 시작</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #20302b;
+      background: #f5f7f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .page {
+      width: min(100% - 40px, 1040px);
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 0;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 750;
+      letter-spacing: -0.04em;
+    }
+
+    .tag {
+      padding: 8px 13px;
+      border: 1px solid #dfe6dc;
+      border-radius: 999px;
+      color: #5b6d62;
+      font-size: 0.85rem;
+    }
+
+    main {
+      display: grid;
+      min-height: calc(100vh - 100px);
+      align-content: center;
+      gap: 64px;
+      padding: 36px 0 80px;
+    }
+
+    .hero {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #56806c;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.7rem, 8vw, 5.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.075em;
+    }
+
+    .intro {
+      max-width: 540px;
+      margin: 24px 0 30px;
+      color: #64736b;
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      line-height: 1.8;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      padding: 0 21px;
+      border-radius: 10px;
+      background: #294d3d;
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+      transition: background 160ms ease, transform 160ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #1d3c2e;
+    }
+
+    .button:focus-visible {
+      outline: 3px solid #82b69a;
+      outline-offset: 3px;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .note {
+      padding: 22px;
+      border: 1px solid #e5e9e1;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .note strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .note p {
+      margin: 0;
+      color: #718078;
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+
+    footer {
+      padding: 0 0 28px;
+      color: #8a968e;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 32px, 1040px);
+      }
+
+      main {
+        gap: 44px;
+        padding-top: 20px;
+      }
+
+      .notes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="brand" href="#" aria-label="작은 시작 홈">작은 시작</a>
+      <span class="tag">오늘의 한 걸음</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <p class="eyebrow">MAKE ROOM FOR GOOD THINGS</p>
+        <h1 id="headline">좋은 하루는<br>작은 시작에서.</h1>
+        <p class="intro">
+          완벽한 계획보다 가벼운 첫걸음이 더 큰 변화를 만들어요.
+          오늘 하고 싶은 일을 하나씩 시작해 보세요.
+        </p>
+        <a class="button" href="#ideas">작은 아이디어 보기</a>
+      </section>
+
+      <section class="notes" id="ideas" aria-label="오늘의 작은 아이디어">
+        <article class="note">
+          <strong>잠깐 걷기</strong>
+          <p>바깥 공기를 마시며 10분만 천천히 걸어 보세요.</p>
+        </article>
+        <article class="note">
+          <strong>한 가지 정리하기</strong>
+          <p>책상 위 한 곳만 정돈해도 마음이 한결 가벼워져요.</p>
+        </article>
+        <article class="note">
+          <strong>고마움 전하기</strong>
+          <p>생각나는 사람에게 짧은 안부를 건네 보세요.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>천천히, 나답게.</footer>
+  </div>
+</body>
+</html>
